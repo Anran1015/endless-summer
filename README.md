@@ -8,13 +8,13 @@
 
 [月门 · Moon](https://anran1015.github.io/endless-summer/#moon)　 [薄翼 · Wings](https://anran1015.github.io/endless-summer/#wings)　 [逆流悬庭 · Orbit](https://anran1015.github.io/endless-summer/#orbit)
 
-轻触或点击画面，琴声会从水声里慢慢浮出来。松手滑行时，听听远处的和声。
+轻触或点击画面，听《薄雾》。合成器的长音悬在远处，水声随着你划水、转身和浮出水面而变化。
 
 **手机**　滑动环视，按住向前游。松手滑行，轻点显示控制，长按箭头上浮或下潜。双击回到起点。
 
 **电脑**　拖动或方向键环视，WASD 游动，空格上浮，Q 下潜。M 切换音乐和水声，R 复位。按 1、2、3 切换水色。
 
-Click or tap the water to hear the original score and the wash of the pool.
+Click or tap to hear Mist, a soft, sustained synth texture behind the sound of water moving with each stroke.
 
 **Touch**　Drag to look around. Hold to swim and release to glide. Tap for sound and depth controls. Double-tap to return.
 
